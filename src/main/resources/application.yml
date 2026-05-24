@@ -1,0 +1,31 @@
+kind: Application
+spring:
+  profiles:
+    active: dev
+  application:
+    name: SHOS
+  datasource:
+    url: jdbc:mysql://localhost:3306/shos?useSSL=false&serverTimezone=UTC
+    username: root
+    password: 806717
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  data:
+    redis:
+      host: localhost
+      client-name: SHOS
+      port: 6379
+      password:
+      database: 0
+      timeout: 60s
+  cache:
+    type: redis
+    redis:
+      host: localhost
+      port: 6379
+      password:
+      database: 0
+      timeout: 60s
+
+
+
+

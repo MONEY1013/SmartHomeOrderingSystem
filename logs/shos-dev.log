@@ -1,0 +1,624 @@
+2026-05-24 13:51:31 [main] INFO  cdut._202419020211.ShosApplication - Starting ShosApplication using Java 25.0.1 with PID 8780 (E:\SmartHomeOrderingSystem\SHOS\target\classes started by QYMONEY in E:\SmartHomeOrderingSystem\SHOS)
+2026-05-24 13:51:31 [main] DEBUG cdut._202419020211.ShosApplication - Running with Spring Boot v4.0.6, Spring v7.0.7
+2026-05-24 13:51:31 [main] INFO  cdut._202419020211.ShosApplication - The following 1 profile is active: "dev"
+2026-05-24 13:51:32 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-05-24 13:51:32 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-05-24 13:51:32 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 11 ms. Found 0 Redis repository interfaces.
+2026-05-24 13:51:32 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8081 (http)
+2026-05-24 13:51:32 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-05-24 13:51:32 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-24 13:51:32 [main] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 1283 ms
+2026-05-24 13:51:33 [main] DEBUG o.s.w.f.ServerHttpObservationFilter - Filter 'webMvcObservationFilter' configured for use
+2026-05-24 13:51:33 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - 57 mappings in 'requestMappingHandlerMapping'
+2026-05-24 13:51:33 [main] DEBUG o.s.w.s.h.SimpleUrlHandlerMapping - Patterns [/webjars/**, /**, /swagger-ui/**, /swagger-ui/*swagger-initializer.js, /webjars/*swagger-ui/**, /webjars/*swagger-ui/*swagger-initializer.js, /webjars/*swagger-ui/5.32.2/*swagger-initializer.js] in 'resourceHandlerMapping'
+2026-05-24 13:51:33 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerAdapter - ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 2 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-05-24 13:51:33 [main] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - ControllerAdvice beans: 2 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-05-24 13:51:33 [main] INFO  c.b.m.e.s.MybatisPlusApplicationContextAware - Register ApplicationContext instances org.springframework.boot.web.server.servlet.context.AnnotationConfigServletWebServerApplicationContext@72bd06ca
+2026-05-24 13:51:34 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2026-05-24 13:51:34 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
+2026-05-24 13:51:34 [main] INFO  cdut._202419020211.ShosApplication - Started ShosApplication in 2.897 seconds (process running for 3.464)
+2026-05-24 13:51:34 [RMI TCP Connection(4)-10.24.33.144] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-24 13:51:34 [RMI TCP Connection(4)-10.24.33.144] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-05-24 13:51:34 [RMI TCP Connection(4)-10.24.33.144] DEBUG o.s.web.servlet.DispatcherServlet - Detected StandardServletMultipartResolver
+2026-05-24 13:51:34 [RMI TCP Connection(4)-10.24.33.144] DEBUG o.s.web.servlet.DispatcherServlet - Detected AcceptHeaderLocaleResolver
+2026-05-24 13:51:34 [RMI TCP Connection(3)-10.24.33.144] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-05-24 13:51:34 [RMI TCP Connection(4)-10.24.33.144] DEBUG o.s.web.servlet.DispatcherServlet - Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@8e38f5b
+2026-05-24 13:51:34 [RMI TCP Connection(4)-10.24.33.144] DEBUG o.s.web.servlet.DispatcherServlet - Detected org.springframework.web.servlet.support.SessionFlashMapManager@6d72a3d6
+2026-05-24 13:51:34 [RMI TCP Connection(4)-10.24.33.144] DEBUG o.s.web.servlet.DispatcherServlet - enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2026-05-24 13:51:34 [RMI TCP Connection(4)-10.24.33.144] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 3 ms
+2026-05-24 13:51:34 [RMI TCP Connection(3)-10.24.33.144] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@5c923281
+2026-05-24 13:51:34 [RMI TCP Connection(3)-10.24.33.144] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-05-24 13:51:44 [http-nio-8081-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - POST "/api/user/send/smsCode", parameters={}
+2026-05-24 13:51:44 [http-nio-8081-exec-1] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.UserController#sendSmsCode(SmsCodeDTO)
+2026-05-24 13:51:44 [http-nio-8081-exec-1] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Read "application/json;charset=UTF-8" to [SmsCodeDTO(phone=13458887334)]
+2026-05-24 13:51:44 [http-nio-8081-exec-1] INFO  c._.service.impl.UserServiceImpl - smsCode:514093
+2026-05-24 13:51:44 [http-nio-8081-exec-1] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 13:51:44 [http-nio-8081-exec-1] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=null)]
+2026-05-24 13:51:44 [http-nio-8081-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 13:51:50 [http-nio-8081-exec-3] DEBUG o.s.web.servlet.DispatcherServlet - POST "/api/user/login/phone", parameters={}
+2026-05-24 13:51:50 [http-nio-8081-exec-3] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.UserController#phoneLogin(UserLoginDTO)
+2026-05-24 13:51:50 [http-nio-8081-exec-3] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Read "application/json;charset=UTF-8" to [UserLoginDTO(phone=13458887334, smsCode=514093)]
+2026-05-24 13:51:50 [http-nio-8081-exec-3] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 13:51:50 [http-nio-8081-exec-3] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data={birthday=2006-03-06, allergyList=["芒果"], tabooList=["肾病"], gender=1 (truncated)...]
+2026-05-24 13:51:50 [http-nio-8081-exec-3] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 13:51:50 [http-nio-8081-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/user/info/get", parameters={}
+2026-05-24 13:51:50 [http-nio-8081-exec-2] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.UserController#getUserInfo(Long)
+2026-05-24 13:51:50 [http-nio-8081-exec-2] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 13:51:50 [http-nio-8081-exec-2] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=User(userId=10, openId=, nickName=MONEY, avatarUrl=, gender=1, birth (truncated)...]
+2026-05-24 13:51:50 [http-nio-8081-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 13:51:50 [http-nio-8081-exec-4] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/family/my/list", parameters={}
+2026-05-24 13:51:50 [http-nio-8081-exec-4] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.FamilyController#getMyFamilies(Long)
+2026-05-24 13:51:50 [http-nio-8081-exec-4] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 13:51:50 [http-nio-8081-exec-4] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=[FamilyListOV(familyId=4, familyName=广西煎蛋群, familyCode=462635, intro (truncated)...]
+2026-05-24 13:51:50 [http-nio-8081-exec-4] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 13:51:52 [http-nio-8081-exec-5] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/user/info/get", parameters={}
+2026-05-24 13:51:52 [http-nio-8081-exec-5] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.UserController#getUserInfo(Long)
+2026-05-24 13:51:52 [http-nio-8081-exec-5] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 13:51:52 [http-nio-8081-exec-5] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=User(userId=10, openId=, nickName=MONEY, avatarUrl=, gender=1, birth (truncated)...]
+2026-05-24 13:51:52 [http-nio-8081-exec-5] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 13:51:54 [http-nio-8081-exec-6] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/family/my/list", parameters={}
+2026-05-24 13:51:54 [http-nio-8081-exec-6] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.FamilyController#getMyFamilies(Long)
+2026-05-24 13:51:54 [http-nio-8081-exec-6] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 13:51:54 [http-nio-8081-exec-6] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=[FamilyListOV(familyId=4, familyName=广西煎蛋群, familyCode=462635, intro (truncated)...]
+2026-05-24 13:51:54 [http-nio-8081-exec-6] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 13:51:56 [http-nio-8081-exec-7] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/dish/category/all", parameters={}
+2026-05-24 13:51:56 [http-nio-8081-exec-7] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.DishController#getAllCategories()
+2026-05-24 13:51:56 [http-nio-8081-exec-7] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 13:51:56 [http-nio-8081-exec-7] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=[DishCategory(categoryId=1, categoryName=家常菜, coverUrl=https://cdn.e (truncated)...]
+2026-05-24 13:51:56 [http-nio-8081-exec-7] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 13:51:57 [http-nio-8081-exec-8] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/dish/list/byCategory?categoryId=2", parameters={masked}
+2026-05-24 13:51:57 [http-nio-8081-exec-8] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.DishController#getDishesByCategory(Long)
+2026-05-24 13:51:57 [http-nio-8081-exec-8] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Using @ExceptionHandler cdut._202419020211.common.exception.GlobalExceptionHandler#handleException(Exception, HttpServletRequest)
+2026-05-24 13:51:57 [http-nio-8081-exec-8] ERROR c._.c.e.GlobalExceptionHandler - 系统异常 [/api/dish/list/byCategory]: 
+### Error querying database.  Cause: java.sql.SQLSyntaxErrorException: Unknown column 'sort_order' in 'order clause'
+### The error may exist in cdut/_202419020211/mapper/DishMapper.java (best guess)
+### The error may involve cdut._202419020211.mapper.DishMapper.selectByCategoryId-Inline
+### The error occurred while setting parameters
+### SQL: SELECT * FROM t_dish WHERE category_id = ? ORDER BY sort_order
+### Cause: java.sql.SQLSyntaxErrorException: Unknown column 'sort_order' in 'order clause'
+; bad SQL grammar []
+org.springframework.jdbc.BadSqlGrammarException: 
+### Error querying database.  Cause: java.sql.SQLSyntaxErrorException: Unknown column 'sort_order' in 'order clause'
+### The error may exist in cdut/_202419020211/mapper/DishMapper.java (best guess)
+### The error may involve cdut._202419020211.mapper.DishMapper.selectByCategoryId-Inline
+### The error occurred while setting parameters
+### SQL: SELECT * FROM t_dish WHERE category_id = ? ORDER BY sort_order
+### Cause: java.sql.SQLSyntaxErrorException: Unknown column 'sort_order' in 'order clause'
+; bad SQL grammar []
+	at org.springframework.jdbc.support.SQLErrorCodeSQLExceptionTranslator.doTranslate(SQLErrorCodeSQLExceptionTranslator.java:244)
+	at org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:102)
+	at org.mybatis.spring.MyBatisExceptionTranslator.translateExceptionIfPossible(MyBatisExceptionTranslator.java:95)
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:347)
+	at jdk.proxy2/jdk.proxy2.$Proxy106.selectList(Unknown Source)
+	at org.mybatis.spring.SqlSessionTemplate.selectList(SqlSessionTemplate.java:194)
+	at com.baomidou.mybatisplus.core.override.MybatisMapperMethod.executeForMany(MybatisMapperMethod.java:164)
+	at com.baomidou.mybatisplus.core.override.MybatisMapperMethod.execute(MybatisMapperMethod.java:77)
+	at com.baomidou.mybatisplus.core.override.MybatisMapperProxy$PlainMethodInvoker.invoke(MybatisMapperProxy.java:156)
+	at com.baomidou.mybatisplus.core.override.MybatisMapperProxy.invoke(MybatisMapperProxy.java:93)
+	at jdk.proxy2/jdk.proxy2.$Proxy112.selectByCategoryId(Unknown Source)
+	at cdut._202419020211.service.impl.DishServiceImpl.getDishesByCategory(DishServiceImpl.java:30)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:359)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:715)
+	at cdut._202419020211.service.impl.DishServiceImpl$$SpringCGLIB$$0.getDishesByCategory(<generated>)
+	at cdut._202419020211.controller.DishController.getDishesByCategory(DishController.java:31)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:892)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:110)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1801)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+Caused by: java.sql.SQLSyntaxErrorException: Unknown column 'sort_order' in 'order clause'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:112)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:988)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.execute(ClientPreparedStatement.java:383)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.execute(ProxyPreparedStatement.java:44)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.execute(HikariProxyPreparedStatement.java)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.apache.ibatis.logging.jdbc.PreparedStatementLogger.invoke(PreparedStatementLogger.java:58)
+	at jdk.proxy3/jdk.proxy3.$Proxy169.execute(Unknown Source)
+	at org.apache.ibatis.executor.statement.PreparedStatementHandler.query(PreparedStatementHandler.java:65)
+	at org.apache.ibatis.executor.statement.RoutingStatementHandler.query(RoutingStatementHandler.java:80)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.apache.ibatis.plugin.Plugin.invoke(Plugin.java:61)
+	at jdk.proxy2/jdk.proxy2.$Proxy168.query(Unknown Source)
+	at org.apache.ibatis.executor.SimpleExecutor.doQuery(SimpleExecutor.java:65)
+	at org.apache.ibatis.executor.BaseExecutor.queryFromDatabase(BaseExecutor.java:336)
+	at org.apache.ibatis.executor.BaseExecutor.query(BaseExecutor.java:158)
+	at org.apache.ibatis.executor.CachingExecutor.query(CachingExecutor.java:110)
+	at com.baomidou.mybatisplus.extension.plugins.MybatisPlusInterceptor.intercept(MybatisPlusInterceptor.java:81)
+	at org.apache.ibatis.plugin.Plugin.invoke(Plugin.java:59)
+	at jdk.proxy2/jdk.proxy2.$Proxy167.query(Unknown Source)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:154)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:147)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:142)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:333)
+	... 60 common frames omitted
+2026-05-24 13:51:57 [http-nio-8081-exec-8] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 13:51:57 [http-nio-8081-exec-8] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=500, msg=服务器错误，请稍后重试, data=null)]
+2026-05-24 13:51:57 [http-nio-8081-exec-8] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.jdbc.BadSqlGrammarException: <EOL><EOL>### Error querying database.  Cause: java.sql.SQLSyntaxErrorException: Unknown column 'sort_order' in 'order clause'<EOL><EOL>### The error may exist in cdut/_202419020211/mapper/DishMapper.java (best guess)<EOL><EOL>### The error may involve cdut._202419020211.mapper.DishMapper.selectByCategoryId-Inline<EOL><EOL>### The error occurred while setting parameters<EOL><EOL>### SQL: SELECT * FROM t_dish WHERE category_id = ? ORDER BY sort_order<EOL><EOL>### Cause: java.sql.SQLSyntaxErrorException: Unknown column 'sort_order' in 'order clause'<EOL>; bad SQL grammar []]
+2026-05-24 13:51:57 [http-nio-8081-exec-8] DEBUG o.s.web.servlet.DispatcherServlet - Completed 500 INTERNAL_SERVER_ERROR
+2026-05-24 13:52:00 [http-nio-8081-exec-9] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/dish/category/all", parameters={}
+2026-05-24 13:52:00 [http-nio-8081-exec-9] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.DishController#getAllCategories()
+2026-05-24 13:52:00 [http-nio-8081-exec-9] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 13:52:00 [http-nio-8081-exec-9] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=[DishCategory(categoryId=1, categoryName=家常菜, coverUrl=https://cdn.e (truncated)...]
+2026-05-24 13:52:00 [http-nio-8081-exec-9] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 13:52:09 [http-nio-8081-exec-10] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/dish/category/all", parameters={}
+2026-05-24 13:52:09 [http-nio-8081-exec-10] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.DishController#getAllCategories()
+2026-05-24 13:52:09 [http-nio-8081-exec-10] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 13:52:09 [http-nio-8081-exec-10] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=[DishCategory(categoryId=1, categoryName=家常菜, coverUrl=https://cdn.e (truncated)...]
+2026-05-24 13:52:09 [http-nio-8081-exec-10] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 13:53:50 [http-nio-8081-exec-3] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/dish/list/byCategory?categoryId=1", parameters={masked}
+2026-05-24 13:53:50 [http-nio-8081-exec-3] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.DishController#getDishesByCategory(Long)
+2026-05-24 13:53:50 [http-nio-8081-exec-3] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Using @ExceptionHandler cdut._202419020211.common.exception.GlobalExceptionHandler#handleException(Exception, HttpServletRequest)
+2026-05-24 13:53:50 [http-nio-8081-exec-3] ERROR c._.c.e.GlobalExceptionHandler - 系统异常 [/api/dish/list/byCategory]: 
+### Error querying database.  Cause: java.sql.SQLSyntaxErrorException: Unknown column 'sort_order' in 'order clause'
+### The error may exist in cdut/_202419020211/mapper/DishMapper.java (best guess)
+### The error may involve cdut._202419020211.mapper.DishMapper.selectByCategoryId-Inline
+### The error occurred while setting parameters
+### SQL: SELECT * FROM t_dish WHERE category_id = ? ORDER BY sort_order
+### Cause: java.sql.SQLSyntaxErrorException: Unknown column 'sort_order' in 'order clause'
+; bad SQL grammar []
+org.springframework.jdbc.BadSqlGrammarException: 
+### Error querying database.  Cause: java.sql.SQLSyntaxErrorException: Unknown column 'sort_order' in 'order clause'
+### The error may exist in cdut/_202419020211/mapper/DishMapper.java (best guess)
+### The error may involve cdut._202419020211.mapper.DishMapper.selectByCategoryId-Inline
+### The error occurred while setting parameters
+### SQL: SELECT * FROM t_dish WHERE category_id = ? ORDER BY sort_order
+### Cause: java.sql.SQLSyntaxErrorException: Unknown column 'sort_order' in 'order clause'
+; bad SQL grammar []
+	at org.springframework.jdbc.support.SQLErrorCodeSQLExceptionTranslator.doTranslate(SQLErrorCodeSQLExceptionTranslator.java:244)
+	at org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:102)
+	at org.mybatis.spring.MyBatisExceptionTranslator.translateExceptionIfPossible(MyBatisExceptionTranslator.java:95)
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:347)
+	at jdk.proxy2/jdk.proxy2.$Proxy106.selectList(Unknown Source)
+	at org.mybatis.spring.SqlSessionTemplate.selectList(SqlSessionTemplate.java:194)
+	at com.baomidou.mybatisplus.core.override.MybatisMapperMethod.executeForMany(MybatisMapperMethod.java:164)
+	at com.baomidou.mybatisplus.core.override.MybatisMapperMethod.execute(MybatisMapperMethod.java:77)
+	at com.baomidou.mybatisplus.core.override.MybatisMapperProxy$PlainMethodInvoker.invoke(MybatisMapperProxy.java:156)
+	at com.baomidou.mybatisplus.core.override.MybatisMapperProxy.invoke(MybatisMapperProxy.java:93)
+	at jdk.proxy2/jdk.proxy2.$Proxy112.selectByCategoryId(Unknown Source)
+	at cdut._202419020211.service.impl.DishServiceImpl.getDishesByCategory(DishServiceImpl.java:30)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:359)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:715)
+	at cdut._202419020211.service.impl.DishServiceImpl$$SpringCGLIB$$0.getDishesByCategory(<generated>)
+	at cdut._202419020211.controller.DishController.getDishesByCategory(DishController.java:31)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:892)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:110)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1801)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+Caused by: java.sql.SQLSyntaxErrorException: Unknown column 'sort_order' in 'order clause'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:112)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:988)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.execute(ClientPreparedStatement.java:383)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.execute(ProxyPreparedStatement.java:44)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.execute(HikariProxyPreparedStatement.java)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.apache.ibatis.logging.jdbc.PreparedStatementLogger.invoke(PreparedStatementLogger.java:58)
+	at jdk.proxy3/jdk.proxy3.$Proxy169.execute(Unknown Source)
+	at org.apache.ibatis.executor.statement.PreparedStatementHandler.query(PreparedStatementHandler.java:65)
+	at org.apache.ibatis.executor.statement.RoutingStatementHandler.query(RoutingStatementHandler.java:80)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.apache.ibatis.plugin.Plugin.invoke(Plugin.java:61)
+	at jdk.proxy2/jdk.proxy2.$Proxy168.query(Unknown Source)
+	at org.apache.ibatis.executor.SimpleExecutor.doQuery(SimpleExecutor.java:65)
+	at org.apache.ibatis.executor.BaseExecutor.queryFromDatabase(BaseExecutor.java:336)
+	at org.apache.ibatis.executor.BaseExecutor.query(BaseExecutor.java:158)
+	at org.apache.ibatis.executor.CachingExecutor.query(CachingExecutor.java:110)
+	at com.baomidou.mybatisplus.extension.plugins.MybatisPlusInterceptor.intercept(MybatisPlusInterceptor.java:81)
+	at org.apache.ibatis.plugin.Plugin.invoke(Plugin.java:59)
+	at jdk.proxy2/jdk.proxy2.$Proxy167.query(Unknown Source)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:154)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:147)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:142)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:333)
+	... 60 common frames omitted
+2026-05-24 13:53:50 [http-nio-8081-exec-3] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 13:53:50 [http-nio-8081-exec-3] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=500, msg=服务器错误，请稍后重试, data=null)]
+2026-05-24 13:53:50 [http-nio-8081-exec-3] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.jdbc.BadSqlGrammarException: <EOL><EOL>### Error querying database.  Cause: java.sql.SQLSyntaxErrorException: Unknown column 'sort_order' in 'order clause'<EOL><EOL>### The error may exist in cdut/_202419020211/mapper/DishMapper.java (best guess)<EOL><EOL>### The error may involve cdut._202419020211.mapper.DishMapper.selectByCategoryId-Inline<EOL><EOL>### The error occurred while setting parameters<EOL><EOL>### SQL: SELECT * FROM t_dish WHERE category_id = ? ORDER BY sort_order<EOL><EOL>### Cause: java.sql.SQLSyntaxErrorException: Unknown column 'sort_order' in 'order clause'<EOL>; bad SQL grammar []]
+2026-05-24 13:53:50 [http-nio-8081-exec-3] DEBUG o.s.web.servlet.DispatcherServlet - Completed 500 INTERNAL_SERVER_ERROR
+2026-05-24 13:58:41 [SpringApplicationShutdownHook] INFO  o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-24 13:58:41 [tomcat-shutdown] INFO  o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-05-24 13:58:41 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-05-24 13:58:41 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-05-24 13:58:44 [main] INFO  cdut._202419020211.ShosApplication - Starting ShosApplication using Java 25.0.1 with PID 5140 (E:\SmartHomeOrderingSystem\SHOS\target\classes started by QYMONEY in E:\SmartHomeOrderingSystem\SHOS)
+2026-05-24 13:58:44 [main] DEBUG cdut._202419020211.ShosApplication - Running with Spring Boot v4.0.6, Spring v7.0.7
+2026-05-24 13:58:44 [main] INFO  cdut._202419020211.ShosApplication - The following 1 profile is active: "dev"
+2026-05-24 13:58:44 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-05-24 13:58:44 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-05-24 13:58:44 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 10 ms. Found 0 Redis repository interfaces.
+2026-05-24 13:58:45 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8081 (http)
+2026-05-24 13:58:45 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-05-24 13:58:45 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-24 13:58:45 [main] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 897 ms
+2026-05-24 13:58:45 [main] DEBUG o.s.w.f.ServerHttpObservationFilter - Filter 'webMvcObservationFilter' configured for use
+2026-05-24 13:58:46 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - 57 mappings in 'requestMappingHandlerMapping'
+2026-05-24 13:58:46 [main] DEBUG o.s.w.s.h.SimpleUrlHandlerMapping - Patterns [/webjars/**, /**, /swagger-ui/**, /swagger-ui/*swagger-initializer.js, /webjars/*swagger-ui/**, /webjars/*swagger-ui/*swagger-initializer.js, /webjars/*swagger-ui/5.32.2/*swagger-initializer.js] in 'resourceHandlerMapping'
+2026-05-24 13:58:46 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerAdapter - ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 2 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-05-24 13:58:46 [main] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - ControllerAdvice beans: 2 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-05-24 13:58:46 [main] INFO  c.b.m.e.s.MybatisPlusApplicationContextAware - Register ApplicationContext instances org.springframework.boot.web.server.servlet.context.AnnotationConfigServletWebServerApplicationContext@72bd06ca
+2026-05-24 13:58:46 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2026-05-24 13:58:46 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
+2026-05-24 13:58:46 [main] INFO  cdut._202419020211.ShosApplication - Started ShosApplication in 2.138 seconds (process running for 2.538)
+2026-05-24 13:58:46 [RMI TCP Connection(4)-10.24.33.144] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-24 13:58:46 [RMI TCP Connection(4)-10.24.33.144] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-05-24 13:58:46 [RMI TCP Connection(4)-10.24.33.144] DEBUG o.s.web.servlet.DispatcherServlet - Detected StandardServletMultipartResolver
+2026-05-24 13:58:46 [RMI TCP Connection(4)-10.24.33.144] DEBUG o.s.web.servlet.DispatcherServlet - Detected AcceptHeaderLocaleResolver
+2026-05-24 13:58:46 [RMI TCP Connection(4)-10.24.33.144] DEBUG o.s.web.servlet.DispatcherServlet - Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@1de733
+2026-05-24 13:58:46 [RMI TCP Connection(4)-10.24.33.144] DEBUG o.s.web.servlet.DispatcherServlet - Detected org.springframework.web.servlet.support.SessionFlashMapManager@1b31aed8
+2026-05-24 13:58:46 [RMI TCP Connection(4)-10.24.33.144] DEBUG o.s.web.servlet.DispatcherServlet - enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2026-05-24 13:58:46 [RMI TCP Connection(4)-10.24.33.144] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2026-05-24 13:58:46 [RMI TCP Connection(1)-10.24.33.144] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-05-24 13:58:46 [RMI TCP Connection(1)-10.24.33.144] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7796f738
+2026-05-24 13:58:46 [RMI TCP Connection(1)-10.24.33.144] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-05-24 13:58:51 [http-nio-8081-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/dish/list/byCategory?categoryId=1", parameters={masked}
+2026-05-24 13:58:51 [http-nio-8081-exec-1] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.DishController#getDishesByCategory(Long)
+2026-05-24 13:58:51 [http-nio-8081-exec-1] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 13:58:51 [http-nio-8081-exec-1] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=[Dish(dishId=1, categoryId=1, dishName=红烧肉, dishImg=https://cdn.exam (truncated)...]
+2026-05-24 13:58:51 [http-nio-8081-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 13:58:58 [http-nio-8081-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/dish/category/all", parameters={}
+2026-05-24 13:58:58 [http-nio-8081-exec-2] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.DishController#getAllCategories()
+2026-05-24 13:58:58 [http-nio-8081-exec-2] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 13:58:58 [http-nio-8081-exec-2] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=[DishCategory(categoryId=1, categoryName=家常菜, coverUrl=https://cdn.e (truncated)...]
+2026-05-24 13:58:58 [http-nio-8081-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 13:58:59 [http-nio-8081-exec-4] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/dish/list/byCategory?categoryId=2", parameters={masked}
+2026-05-24 13:58:59 [http-nio-8081-exec-4] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.DishController#getDishesByCategory(Long)
+2026-05-24 13:58:59 [http-nio-8081-exec-4] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 13:58:59 [http-nio-8081-exec-4] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=[Dish(dishId=6, categoryId=2, dishName=蛋炒饭, dishImg=https://cdn.exam (truncated)...]
+2026-05-24 13:58:59 [http-nio-8081-exec-4] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 13:59:01 [http-nio-8081-exec-10] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/dish/category/all", parameters={}
+2026-05-24 13:59:01 [http-nio-8081-exec-10] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.DishController#getAllCategories()
+2026-05-24 13:59:01 [http-nio-8081-exec-10] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 13:59:01 [http-nio-8081-exec-10] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=[DishCategory(categoryId=1, categoryName=家常菜, coverUrl=https://cdn.e (truncated)...]
+2026-05-24 13:59:01 [http-nio-8081-exec-10] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 13:59:03 [http-nio-8081-exec-6] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/dish/list/byCategory?categoryId=3", parameters={masked}
+2026-05-24 13:59:03 [http-nio-8081-exec-6] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.DishController#getDishesByCategory(Long)
+2026-05-24 13:59:03 [http-nio-8081-exec-6] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 13:59:03 [http-nio-8081-exec-6] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=[Dish(dishId=8, categoryId=3, dishName=冬瓜排骨汤, dishImg=https://cdn.ex (truncated)...]
+2026-05-24 13:59:03 [http-nio-8081-exec-6] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 13:59:06 [http-nio-8081-exec-5] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/dish/category/all", parameters={}
+2026-05-24 13:59:06 [http-nio-8081-exec-5] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.DishController#getAllCategories()
+2026-05-24 13:59:06 [http-nio-8081-exec-5] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 13:59:06 [http-nio-8081-exec-5] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=[DishCategory(categoryId=1, categoryName=家常菜, coverUrl=https://cdn.e (truncated)...]
+2026-05-24 13:59:06 [http-nio-8081-exec-5] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 13:59:07 [http-nio-8081-exec-7] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/dish/list/byCategory?categoryId=5", parameters={masked}
+2026-05-24 13:59:07 [http-nio-8081-exec-7] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.DishController#getDishesByCategory(Long)
+2026-05-24 13:59:07 [http-nio-8081-exec-7] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 13:59:07 [http-nio-8081-exec-7] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=[Dish(dishId=12, categoryId=5, dishName=虾仁蒸蛋, dishImg=https://cdn.ex (truncated)...]
+2026-05-24 13:59:07 [http-nio-8081-exec-7] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 13:59:09 [http-nio-8081-exec-8] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/dish/category/all", parameters={}
+2026-05-24 13:59:09 [http-nio-8081-exec-8] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.DishController#getAllCategories()
+2026-05-24 13:59:09 [http-nio-8081-exec-8] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 13:59:09 [http-nio-8081-exec-8] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=[DishCategory(categoryId=1, categoryName=家常菜, coverUrl=https://cdn.e (truncated)...]
+2026-05-24 13:59:09 [http-nio-8081-exec-8] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 13:59:10 [http-nio-8081-exec-9] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/dish/list/byCategory?categoryId=6", parameters={masked}
+2026-05-24 13:59:10 [http-nio-8081-exec-9] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.DishController#getDishesByCategory(Long)
+2026-05-24 13:59:10 [http-nio-8081-exec-9] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 13:59:10 [http-nio-8081-exec-9] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=[Dish(dishId=13, categoryId=6, dishName=清蒸鲈鱼, dishImg=https://cdn.ex (truncated)...]
+2026-05-24 13:59:10 [http-nio-8081-exec-9] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 13:59:12 [http-nio-8081-exec-3] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/dish/category/all", parameters={}
+2026-05-24 13:59:12 [http-nio-8081-exec-3] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.DishController#getAllCategories()
+2026-05-24 13:59:12 [http-nio-8081-exec-3] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 13:59:12 [http-nio-8081-exec-3] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=[DishCategory(categoryId=1, categoryName=家常菜, coverUrl=https://cdn.e (truncated)...]
+2026-05-24 13:59:12 [http-nio-8081-exec-3] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 13:59:13 [http-nio-8081-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/family/my/list", parameters={}
+2026-05-24 13:59:13 [http-nio-8081-exec-1] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.FamilyController#getMyFamilies(Long)
+2026-05-24 13:59:13 [http-nio-8081-exec-1] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 13:59:13 [http-nio-8081-exec-1] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=[FamilyListOV(familyId=4, familyName=广西煎蛋群, familyCode=462635, intro (truncated)...]
+2026-05-24 13:59:13 [http-nio-8081-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 13:59:15 [http-nio-8081-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - POST "/api/family/switch", parameters={}
+2026-05-24 13:59:15 [http-nio-8081-exec-2] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.FamilyController#switchFamily(Long, Map)
+2026-05-24 13:59:15 [http-nio-8081-exec-2] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Read "application/json;charset=UTF-8" to [{familyId=4}]
+2026-05-24 13:59:15 [http-nio-8081-exec-2] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 13:59:15 [http-nio-8081-exec-2] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=null)]
+2026-05-24 13:59:15 [http-nio-8081-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 13:59:15 [http-nio-8081-exec-4] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/chat/history/list?familyId=4&pageNum=1&pageSize=20", parameters={masked}
+2026-05-24 13:59:15 [http-nio-8081-exec-4] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.ChatController#getHistory(Long, int, int)
+2026-05-24 13:59:15 [http-nio-8081-exec-4] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 13:59:15 [http-nio-8081-exec-4] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=PageResult(total=0, pages=0, list=[]))]
+2026-05-24 13:59:15 [http-nio-8081-exec-4] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 13:59:15 [http-nio-8081-exec-10] DEBUG o.s.web.servlet.DispatcherServlet - GET "/chat/connect/4/eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjEwLCJzdWIiOiIxMCIsImlhdCI6MTc3OTYwMTkxMCwiZXhwIjoxNzc5Njg4MzEwfQ.OE-oxnuEe_1WjA4WJMNwztrdPmu5Cl9PgzHZ9DWewnh-uwjHi2od0M6qZuXTs5vgjDAaLagKSoCgD3R-MB28Qg", parameters={}
+2026-05-24 13:59:15 [http-nio-8081-exec-10] DEBUG o.s.w.s.h.SimpleUrlHandlerMapping - Mapped to ResourceHttpRequestHandler [classpath [META-INF/resources/], classpath [resources/], classpath [static/], classpath [public/], ServletContext [/]]
+2026-05-24 13:59:15 [http-nio-8081-exec-10] DEBUG o.s.web.cors.DefaultCorsProcessor - Skip: no CORS configuration has been provided
+2026-05-24 13:59:15 [http-nio-8081-exec-10] DEBUG o.s.w.s.r.ResourceHttpRequestHandler - Resource not found for path [chat/connect/4/eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjEwLCJzdWIiOiIxMCIsImlhdCI6MTc3OTYwMTkxMCwiZXhwIjoxNzc5Njg4MzEwfQ.OE-oxnuEe_1WjA4WJMNwztrdPmu5Cl9PgzHZ9DWewnh-uwjHi2od0M6qZuXTs5vgjDAaLagKSoCgD3R-MB28Qg]
+2026-05-24 13:59:15 [http-nio-8081-exec-10] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Using @ExceptionHandler cdut._202419020211.common.exception.GlobalExceptionHandler#handleNoResourceFound(NoResourceFoundException)
+2026-05-24 13:59:15 [http-nio-8081-exec-10] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 13:59:15 [http-nio-8081-exec-10] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=404, msg=请求的资源不存在, data=null)]
+2026-05-24 13:59:15 [http-nio-8081-exec-10] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource chat/connect/4/eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjEwLCJzdWIiOiIxMCIsImlhdCI6MTc3OTYwMTkxMCwiZXhwIjoxNzc5Njg4MzEwfQ.OE-oxnuEe_1WjA4WJMNwztrdPmu5Cl9PgzHZ9DWewnh-uwjHi2od0M6qZuXTs5vgjDAaLagKSoCgD3R-MB28Qg for request '/chat/connect/4/eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjEwLCJzdWIiOiIxMCIsImlhdCI6MTc3OTYwMTkxMCwiZXhwIjoxNzc5Njg4MzEwfQ.OE-oxnuEe_1WjA4WJMNwztrdPmu5Cl9PgzHZ9DWewnh-uwjHi2od0M6qZuXTs5vgjDAaLagKSoCgD3R-MB28Qg'.]
+2026-05-24 13:59:15 [http-nio-8081-exec-10] DEBUG o.s.web.servlet.DispatcherServlet - Completed 404 NOT_FOUND
+2026-05-24 13:59:17 [http-nio-8081-exec-6] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/family/my/list", parameters={}
+2026-05-24 13:59:17 [http-nio-8081-exec-6] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.FamilyController#getMyFamilies(Long)
+2026-05-24 13:59:17 [http-nio-8081-exec-6] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 13:59:17 [http-nio-8081-exec-6] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=[FamilyListOV(familyId=4, familyName=广西煎蛋群, familyCode=462635, intro (truncated)...]
+2026-05-24 13:59:17 [http-nio-8081-exec-6] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 13:59:18 [http-nio-8081-exec-5] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/chat/history/list?familyId=4&pageNum=1&pageSize=20", parameters={masked}
+2026-05-24 13:59:18 [http-nio-8081-exec-5] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.ChatController#getHistory(Long, int, int)
+2026-05-24 13:59:18 [http-nio-8081-exec-5] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 13:59:18 [http-nio-8081-exec-5] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=PageResult(total=0, pages=0, list=[]))]
+2026-05-24 13:59:18 [http-nio-8081-exec-5] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 13:59:18 [http-nio-8081-exec-7] DEBUG o.s.web.servlet.DispatcherServlet - GET "/chat/connect/4/eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjEwLCJzdWIiOiIxMCIsImlhdCI6MTc3OTYwMTkxMCwiZXhwIjoxNzc5Njg4MzEwfQ.OE-oxnuEe_1WjA4WJMNwztrdPmu5Cl9PgzHZ9DWewnh-uwjHi2od0M6qZuXTs5vgjDAaLagKSoCgD3R-MB28Qg", parameters={}
+2026-05-24 13:59:18 [http-nio-8081-exec-7] DEBUG o.s.w.s.h.SimpleUrlHandlerMapping - Mapped to ResourceHttpRequestHandler [classpath [META-INF/resources/], classpath [resources/], classpath [static/], classpath [public/], ServletContext [/]]
+2026-05-24 13:59:18 [http-nio-8081-exec-7] DEBUG o.s.web.cors.DefaultCorsProcessor - Skip: no CORS configuration has been provided
+2026-05-24 13:59:18 [http-nio-8081-exec-7] DEBUG o.s.w.s.r.ResourceHttpRequestHandler - Resource not found for path [chat/connect/4/eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjEwLCJzdWIiOiIxMCIsImlhdCI6MTc3OTYwMTkxMCwiZXhwIjoxNzc5Njg4MzEwfQ.OE-oxnuEe_1WjA4WJMNwztrdPmu5Cl9PgzHZ9DWewnh-uwjHi2od0M6qZuXTs5vgjDAaLagKSoCgD3R-MB28Qg]
+2026-05-24 13:59:18 [http-nio-8081-exec-7] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Using @ExceptionHandler cdut._202419020211.common.exception.GlobalExceptionHandler#handleNoResourceFound(NoResourceFoundException)
+2026-05-24 13:59:18 [http-nio-8081-exec-7] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 13:59:18 [http-nio-8081-exec-7] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=404, msg=请求的资源不存在, data=null)]
+2026-05-24 13:59:18 [http-nio-8081-exec-7] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource chat/connect/4/eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjEwLCJzdWIiOiIxMCIsImlhdCI6MTc3OTYwMTkxMCwiZXhwIjoxNzc5Njg4MzEwfQ.OE-oxnuEe_1WjA4WJMNwztrdPmu5Cl9PgzHZ9DWewnh-uwjHi2od0M6qZuXTs5vgjDAaLagKSoCgD3R-MB28Qg for request '/chat/connect/4/eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjEwLCJzdWIiOiIxMCIsImlhdCI6MTc3OTYwMTkxMCwiZXhwIjoxNzc5Njg4MzEwfQ.OE-oxnuEe_1WjA4WJMNwztrdPmu5Cl9PgzHZ9DWewnh-uwjHi2od0M6qZuXTs5vgjDAaLagKSoCgD3R-MB28Qg'.]
+2026-05-24 13:59:18 [http-nio-8081-exec-7] DEBUG o.s.web.servlet.DispatcherServlet - Completed 404 NOT_FOUND
+2026-05-24 13:59:18 [http-nio-8081-exec-8] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/dish/category/all", parameters={}
+2026-05-24 13:59:18 [http-nio-8081-exec-8] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.DishController#getAllCategories()
+2026-05-24 13:59:18 [http-nio-8081-exec-8] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 13:59:18 [http-nio-8081-exec-8] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=[DishCategory(categoryId=1, categoryName=家常菜, coverUrl=https://cdn.e (truncated)...]
+2026-05-24 13:59:18 [http-nio-8081-exec-8] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 13:59:21 [http-nio-8081-exec-9] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/order/dish/list?familyId=4&pageNum=1&pageSize=10", parameters={masked}
+2026-05-24 13:59:21 [http-nio-8081-exec-9] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.OrderController#getOrderList(Long, int, int)
+2026-05-24 13:59:21 [http-nio-8081-exec-9] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 13:59:21 [http-nio-8081-exec-9] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=PageResult(total=0, pages=0, list=[]))]
+2026-05-24 13:59:21 [http-nio-8081-exec-9] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 13:59:24 [http-nio-8081-exec-3] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/stock/list?familyId=4", parameters={masked}
+2026-05-24 13:59:24 [http-nio-8081-exec-3] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.StockController#getStockList(Long, int, int, String)
+2026-05-24 13:59:24 [http-nio-8081-exec-3] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 13:59:24 [http-nio-8081-exec-3] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=PageResult(total=0, pages=0, list=[]))]
+2026-05-24 13:59:24 [http-nio-8081-exec-3] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 13:59:29 [http-nio-8081-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/social/post/list?pageNum=1&pageSize=10&type=new", parameters={masked}
+2026-05-24 13:59:29 [http-nio-8081-exec-1] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.SocialController#getPostList(int, int, String)
+2026-05-24 13:59:29 [http-nio-8081-exec-1] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 13:59:29 [http-nio-8081-exec-1] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=PageResult(total=0, pages=0, list=[]))]
+2026-05-24 13:59:29 [http-nio-8081-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 13:59:31 [http-nio-8081-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/order/dish/list?familyId=4&pageNum=1&pageSize=10", parameters={masked}
+2026-05-24 13:59:31 [http-nio-8081-exec-2] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.OrderController#getOrderList(Long, int, int)
+2026-05-24 13:59:31 [http-nio-8081-exec-2] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 13:59:31 [http-nio-8081-exec-2] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=PageResult(total=0, pages=0, list=[]))]
+2026-05-24 13:59:31 [http-nio-8081-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 13:59:32 [http-nio-8081-exec-4] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/dish/category/all", parameters={}
+2026-05-24 13:59:32 [http-nio-8081-exec-4] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.DishController#getAllCategories()
+2026-05-24 13:59:32 [http-nio-8081-exec-4] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 13:59:32 [http-nio-8081-exec-4] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=[DishCategory(categoryId=1, categoryName=家常菜, coverUrl=https://cdn.e (truncated)...]
+2026-05-24 13:59:32 [http-nio-8081-exec-4] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 13:59:33 [http-nio-8081-exec-10] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/chat/history/list?familyId=4&pageNum=1&pageSize=20", parameters={masked}
+2026-05-24 13:59:33 [http-nio-8081-exec-10] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.ChatController#getHistory(Long, int, int)
+2026-05-24 13:59:33 [http-nio-8081-exec-10] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 13:59:33 [http-nio-8081-exec-10] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=PageResult(total=0, pages=0, list=[]))]
+2026-05-24 13:59:33 [http-nio-8081-exec-10] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 13:59:33 [http-nio-8081-exec-6] DEBUG o.s.web.servlet.DispatcherServlet - GET "/chat/connect/4/eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjEwLCJzdWIiOiIxMCIsImlhdCI6MTc3OTYwMTkxMCwiZXhwIjoxNzc5Njg4MzEwfQ.OE-oxnuEe_1WjA4WJMNwztrdPmu5Cl9PgzHZ9DWewnh-uwjHi2od0M6qZuXTs5vgjDAaLagKSoCgD3R-MB28Qg", parameters={}
+2026-05-24 13:59:33 [http-nio-8081-exec-6] DEBUG o.s.w.s.h.SimpleUrlHandlerMapping - Mapped to ResourceHttpRequestHandler [classpath [META-INF/resources/], classpath [resources/], classpath [static/], classpath [public/], ServletContext [/]]
+2026-05-24 13:59:33 [http-nio-8081-exec-6] DEBUG o.s.web.cors.DefaultCorsProcessor - Skip: no CORS configuration has been provided
+2026-05-24 13:59:33 [http-nio-8081-exec-6] DEBUG o.s.w.s.r.ResourceHttpRequestHandler - Resource not found for path [chat/connect/4/eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjEwLCJzdWIiOiIxMCIsImlhdCI6MTc3OTYwMTkxMCwiZXhwIjoxNzc5Njg4MzEwfQ.OE-oxnuEe_1WjA4WJMNwztrdPmu5Cl9PgzHZ9DWewnh-uwjHi2od0M6qZuXTs5vgjDAaLagKSoCgD3R-MB28Qg]
+2026-05-24 13:59:33 [http-nio-8081-exec-6] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Using @ExceptionHandler cdut._202419020211.common.exception.GlobalExceptionHandler#handleNoResourceFound(NoResourceFoundException)
+2026-05-24 13:59:33 [http-nio-8081-exec-6] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 13:59:33 [http-nio-8081-exec-6] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=404, msg=请求的资源不存在, data=null)]
+2026-05-24 13:59:33 [http-nio-8081-exec-6] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource chat/connect/4/eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjEwLCJzdWIiOiIxMCIsImlhdCI6MTc3OTYwMTkxMCwiZXhwIjoxNzc5Njg4MzEwfQ.OE-oxnuEe_1WjA4WJMNwztrdPmu5Cl9PgzHZ9DWewnh-uwjHi2od0M6qZuXTs5vgjDAaLagKSoCgD3R-MB28Qg for request '/chat/connect/4/eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjEwLCJzdWIiOiIxMCIsImlhdCI6MTc3OTYwMTkxMCwiZXhwIjoxNzc5Njg4MzEwfQ.OE-oxnuEe_1WjA4WJMNwztrdPmu5Cl9PgzHZ9DWewnh-uwjHi2od0M6qZuXTs5vgjDAaLagKSoCgD3R-MB28Qg'.]
+2026-05-24 13:59:33 [http-nio-8081-exec-6] DEBUG o.s.web.servlet.DispatcherServlet - Completed 404 NOT_FOUND
+2026-05-24 13:59:34 [http-nio-8081-exec-5] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/dish/category/all", parameters={}
+2026-05-24 13:59:34 [http-nio-8081-exec-5] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.DishController#getAllCategories()
+2026-05-24 13:59:34 [http-nio-8081-exec-5] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 13:59:34 [http-nio-8081-exec-5] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=[DishCategory(categoryId=1, categoryName=家常菜, coverUrl=https://cdn.e (truncated)...]
+2026-05-24 13:59:34 [http-nio-8081-exec-5] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 13:59:37 [http-nio-8081-exec-7] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/dish/list/byCategory?categoryId=1", parameters={masked}
+2026-05-24 13:59:37 [http-nio-8081-exec-7] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.DishController#getDishesByCategory(Long)
+2026-05-24 13:59:37 [http-nio-8081-exec-7] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 13:59:37 [http-nio-8081-exec-7] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=[Dish(dishId=1, categoryId=1, dishName=红烧肉, dishImg=https://cdn.exam (truncated)...]
+2026-05-24 13:59:37 [http-nio-8081-exec-7] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 13:59:41 [http-nio-8081-exec-8] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/dish/category/all", parameters={}
+2026-05-24 13:59:41 [http-nio-8081-exec-8] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.DishController#getAllCategories()
+2026-05-24 13:59:41 [http-nio-8081-exec-8] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 13:59:41 [http-nio-8081-exec-8] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=[DishCategory(categoryId=1, categoryName=家常菜, coverUrl=https://cdn.e (truncated)...]
+2026-05-24 13:59:41 [http-nio-8081-exec-8] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 13:59:42 [http-nio-8081-exec-9] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/order/dish/list?familyId=4&pageNum=1&pageSize=10", parameters={masked}
+2026-05-24 13:59:42 [http-nio-8081-exec-9] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.OrderController#getOrderList(Long, int, int)
+2026-05-24 13:59:42 [http-nio-8081-exec-9] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 13:59:42 [http-nio-8081-exec-9] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=PageResult(total=0, pages=0, list=[]))]
+2026-05-24 13:59:42 [http-nio-8081-exec-9] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 13:59:48 [http-nio-8081-exec-3] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/order/dish/list?familyId=4&pageNum=1&pageSize=10", parameters={masked}
+2026-05-24 13:59:48 [http-nio-8081-exec-3] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.OrderController#getOrderList(Long, int, int)
+2026-05-24 13:59:48 [http-nio-8081-exec-3] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 13:59:48 [http-nio-8081-exec-3] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=PageResult(total=0, pages=0, list=[]))]
+2026-05-24 13:59:48 [http-nio-8081-exec-3] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 13:59:52 [http-nio-8081-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/dish/category/all", parameters={}
+2026-05-24 13:59:52 [http-nio-8081-exec-1] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.DishController#getAllCategories()
+2026-05-24 13:59:52 [http-nio-8081-exec-1] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 13:59:52 [http-nio-8081-exec-1] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=[DishCategory(categoryId=1, categoryName=家常菜, coverUrl=https://cdn.e (truncated)...]
+2026-05-24 13:59:52 [http-nio-8081-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 13:59:57 [http-nio-8081-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/family/my/list", parameters={}
+2026-05-24 13:59:57 [http-nio-8081-exec-2] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.FamilyController#getMyFamilies(Long)
+2026-05-24 13:59:57 [http-nio-8081-exec-2] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 13:59:57 [http-nio-8081-exec-2] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=[FamilyListOV(familyId=4, familyName=广西煎蛋群, familyCode=462635, intro (truncated)...]
+2026-05-24 13:59:57 [http-nio-8081-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 13:59:59 [http-nio-8081-exec-4] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/chat/history/list?familyId=4&pageNum=1&pageSize=20", parameters={masked}
+2026-05-24 13:59:59 [http-nio-8081-exec-4] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.ChatController#getHistory(Long, int, int)
+2026-05-24 13:59:59 [http-nio-8081-exec-4] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 13:59:59 [http-nio-8081-exec-4] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=PageResult(total=0, pages=0, list=[]))]
+2026-05-24 13:59:59 [http-nio-8081-exec-4] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 14:00:00 [http-nio-8081-exec-10] DEBUG o.s.web.servlet.DispatcherServlet - GET "/chat/connect/4/eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjEwLCJzdWIiOiIxMCIsImlhdCI6MTc3OTYwMTkxMCwiZXhwIjoxNzc5Njg4MzEwfQ.OE-oxnuEe_1WjA4WJMNwztrdPmu5Cl9PgzHZ9DWewnh-uwjHi2od0M6qZuXTs5vgjDAaLagKSoCgD3R-MB28Qg", parameters={}
+2026-05-24 14:00:00 [http-nio-8081-exec-10] DEBUG o.s.w.s.h.SimpleUrlHandlerMapping - Mapped to ResourceHttpRequestHandler [classpath [META-INF/resources/], classpath [resources/], classpath [static/], classpath [public/], ServletContext [/]]
+2026-05-24 14:00:00 [http-nio-8081-exec-10] DEBUG o.s.web.cors.DefaultCorsProcessor - Skip: no CORS configuration has been provided
+2026-05-24 14:00:00 [http-nio-8081-exec-10] DEBUG o.s.w.s.r.ResourceHttpRequestHandler - Resource not found for path [chat/connect/4/eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjEwLCJzdWIiOiIxMCIsImlhdCI6MTc3OTYwMTkxMCwiZXhwIjoxNzc5Njg4MzEwfQ.OE-oxnuEe_1WjA4WJMNwztrdPmu5Cl9PgzHZ9DWewnh-uwjHi2od0M6qZuXTs5vgjDAaLagKSoCgD3R-MB28Qg]
+2026-05-24 14:00:00 [http-nio-8081-exec-10] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Using @ExceptionHandler cdut._202419020211.common.exception.GlobalExceptionHandler#handleNoResourceFound(NoResourceFoundException)
+2026-05-24 14:00:00 [http-nio-8081-exec-10] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 14:00:00 [http-nio-8081-exec-10] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=404, msg=请求的资源不存在, data=null)]
+2026-05-24 14:00:00 [http-nio-8081-exec-10] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource chat/connect/4/eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjEwLCJzdWIiOiIxMCIsImlhdCI6MTc3OTYwMTkxMCwiZXhwIjoxNzc5Njg4MzEwfQ.OE-oxnuEe_1WjA4WJMNwztrdPmu5Cl9PgzHZ9DWewnh-uwjHi2od0M6qZuXTs5vgjDAaLagKSoCgD3R-MB28Qg for request '/chat/connect/4/eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjEwLCJzdWIiOiIxMCIsImlhdCI6MTc3OTYwMTkxMCwiZXhwIjoxNzc5Njg4MzEwfQ.OE-oxnuEe_1WjA4WJMNwztrdPmu5Cl9PgzHZ9DWewnh-uwjHi2od0M6qZuXTs5vgjDAaLagKSoCgD3R-MB28Qg'.]
+2026-05-24 14:00:00 [http-nio-8081-exec-10] DEBUG o.s.web.servlet.DispatcherServlet - Completed 404 NOT_FOUND
+2026-05-24 14:00:00 [http-nio-8081-exec-6] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/dish/category/all", parameters={}
+2026-05-24 14:00:00 [http-nio-8081-exec-6] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.DishController#getAllCategories()
+2026-05-24 14:00:00 [http-nio-8081-exec-6] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 14:00:00 [http-nio-8081-exec-6] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=[DishCategory(categoryId=1, categoryName=家常菜, coverUrl=https://cdn.e (truncated)...]
+2026-05-24 14:00:00 [http-nio-8081-exec-6] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 14:00:28 [http-nio-8081-exec-5] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/dish/list/byCategory?categoryId=1", parameters={masked}
+2026-05-24 14:00:28 [http-nio-8081-exec-5] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.DishController#getDishesByCategory(Long)
+2026-05-24 14:00:28 [http-nio-8081-exec-5] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 14:00:28 [http-nio-8081-exec-5] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=[Dish(dishId=1, categoryId=1, dishName=红烧肉, dishImg=https://cdn.exam (truncated)...]
+2026-05-24 14:00:28 [http-nio-8081-exec-5] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 14:00:29 [http-nio-8081-exec-7] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/dish/detail?dishId=1", parameters={masked}
+2026-05-24 14:00:29 [http-nio-8081-exec-7] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.DishController#getDishDetail(Long)
+2026-05-24 14:00:29 [http-nio-8081-exec-7] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 14:00:29 [http-nio-8081-exec-7] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=Dish(dishId=1, categoryId=1, dishName=红烧肉, dishImg=https://cdn.examp (truncated)...]
+2026-05-24 14:00:29 [http-nio-8081-exec-7] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 14:00:34 [http-nio-8081-exec-8] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/order/dish/list?familyId=4&pageNum=1&pageSize=10", parameters={masked}
+2026-05-24 14:00:34 [http-nio-8081-exec-8] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.OrderController#getOrderList(Long, int, int)
+2026-05-24 14:00:34 [http-nio-8081-exec-8] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 14:00:34 [http-nio-8081-exec-8] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=PageResult(total=0, pages=0, list=[]))]
+2026-05-24 14:00:34 [http-nio-8081-exec-8] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 14:00:35 [http-nio-8081-exec-9] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/dish/category/all", parameters={}
+2026-05-24 14:00:35 [http-nio-8081-exec-9] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.DishController#getAllCategories()
+2026-05-24 14:00:35 [http-nio-8081-exec-9] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 14:00:35 [http-nio-8081-exec-9] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=[DishCategory(categoryId=1, categoryName=家常菜, coverUrl=https://cdn.e (truncated)...]
+2026-05-24 14:00:35 [http-nio-8081-exec-9] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 14:00:40 [http-nio-8081-exec-3] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/order/dish/list?familyId=4&pageNum=1&pageSize=10", parameters={masked}
+2026-05-24 14:00:40 [http-nio-8081-exec-3] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.OrderController#getOrderList(Long, int, int)
+2026-05-24 14:00:40 [http-nio-8081-exec-3] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 14:00:40 [http-nio-8081-exec-3] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=PageResult(total=0, pages=0, list=[]))]
+2026-05-24 14:00:40 [http-nio-8081-exec-3] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 14:00:42 [http-nio-8081-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/family/my/list", parameters={}
+2026-05-24 14:00:42 [http-nio-8081-exec-1] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.FamilyController#getMyFamilies(Long)
+2026-05-24 14:00:42 [http-nio-8081-exec-1] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 14:00:42 [http-nio-8081-exec-1] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=[FamilyListOV(familyId=4, familyName=广西煎蛋群, familyCode=462635, intro (truncated)...]
+2026-05-24 14:00:42 [http-nio-8081-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 14:00:44 [http-nio-8081-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/order/dish/list?familyId=4&pageNum=1&pageSize=10", parameters={masked}
+2026-05-24 14:00:44 [http-nio-8081-exec-2] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.OrderController#getOrderList(Long, int, int)
+2026-05-24 14:00:44 [http-nio-8081-exec-2] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 14:00:44 [http-nio-8081-exec-2] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=PageResult(total=0, pages=0, list=[]))]
+2026-05-24 14:00:44 [http-nio-8081-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 14:00:45 [http-nio-8081-exec-4] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/dish/category/all", parameters={}
+2026-05-24 14:00:45 [http-nio-8081-exec-4] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.DishController#getAllCategories()
+2026-05-24 14:00:45 [http-nio-8081-exec-4] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 14:00:45 [http-nio-8081-exec-4] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=[DishCategory(categoryId=1, categoryName=家常菜, coverUrl=https://cdn.e (truncated)...]
+2026-05-24 14:00:45 [http-nio-8081-exec-4] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 14:00:46 [http-nio-8081-exec-10] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/dish/list/byCategory?categoryId=1", parameters={masked}
+2026-05-24 14:00:46 [http-nio-8081-exec-10] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.DishController#getDishesByCategory(Long)
+2026-05-24 14:00:46 [http-nio-8081-exec-10] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 14:00:46 [http-nio-8081-exec-10] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=[Dish(dishId=1, categoryId=1, dishName=红烧肉, dishImg=https://cdn.exam (truncated)...]
+2026-05-24 14:00:46 [http-nio-8081-exec-10] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 14:00:46 [http-nio-8081-exec-6] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/dish/detail?dishId=1", parameters={masked}
+2026-05-24 14:00:46 [http-nio-8081-exec-6] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.DishController#getDishDetail(Long)
+2026-05-24 14:00:46 [http-nio-8081-exec-6] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 14:00:46 [http-nio-8081-exec-6] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=Dish(dishId=1, categoryId=1, dishName=红烧肉, dishImg=https://cdn.examp (truncated)...]
+2026-05-24 14:00:46 [http-nio-8081-exec-6] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 14:01:15 [http-nio-8081-exec-7] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/chat/history/list?familyId=4&pageNum=1&pageSize=20", parameters={masked}
+2026-05-24 14:01:15 [http-nio-8081-exec-7] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.ChatController#getHistory(Long, int, int)
+2026-05-24 14:01:15 [http-nio-8081-exec-7] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 14:01:15 [http-nio-8081-exec-7] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=PageResult(total=0, pages=0, list=[]))]
+2026-05-24 14:01:15 [http-nio-8081-exec-7] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 14:01:15 [http-nio-8081-exec-8] DEBUG o.s.web.servlet.DispatcherServlet - GET "/chat/connect/4/eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjEwLCJzdWIiOiIxMCIsImlhdCI6MTc3OTYwMTkxMCwiZXhwIjoxNzc5Njg4MzEwfQ.OE-oxnuEe_1WjA4WJMNwztrdPmu5Cl9PgzHZ9DWewnh-uwjHi2od0M6qZuXTs5vgjDAaLagKSoCgD3R-MB28Qg", parameters={}
+2026-05-24 14:01:15 [http-nio-8081-exec-8] DEBUG o.s.w.s.h.SimpleUrlHandlerMapping - Mapped to ResourceHttpRequestHandler [classpath [META-INF/resources/], classpath [resources/], classpath [static/], classpath [public/], ServletContext [/]]
+2026-05-24 14:01:15 [http-nio-8081-exec-8] DEBUG o.s.web.cors.DefaultCorsProcessor - Skip: no CORS configuration has been provided
+2026-05-24 14:01:15 [http-nio-8081-exec-8] DEBUG o.s.w.s.r.ResourceHttpRequestHandler - Resource not found for path [chat/connect/4/eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjEwLCJzdWIiOiIxMCIsImlhdCI6MTc3OTYwMTkxMCwiZXhwIjoxNzc5Njg4MzEwfQ.OE-oxnuEe_1WjA4WJMNwztrdPmu5Cl9PgzHZ9DWewnh-uwjHi2od0M6qZuXTs5vgjDAaLagKSoCgD3R-MB28Qg]
+2026-05-24 14:01:15 [http-nio-8081-exec-8] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Using @ExceptionHandler cdut._202419020211.common.exception.GlobalExceptionHandler#handleNoResourceFound(NoResourceFoundException)
+2026-05-24 14:01:15 [http-nio-8081-exec-8] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 14:01:15 [http-nio-8081-exec-8] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=404, msg=请求的资源不存在, data=null)]
+2026-05-24 14:01:15 [http-nio-8081-exec-8] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource chat/connect/4/eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjEwLCJzdWIiOiIxMCIsImlhdCI6MTc3OTYwMTkxMCwiZXhwIjoxNzc5Njg4MzEwfQ.OE-oxnuEe_1WjA4WJMNwztrdPmu5Cl9PgzHZ9DWewnh-uwjHi2od0M6qZuXTs5vgjDAaLagKSoCgD3R-MB28Qg for request '/chat/connect/4/eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjEwLCJzdWIiOiIxMCIsImlhdCI6MTc3OTYwMTkxMCwiZXhwIjoxNzc5Njg4MzEwfQ.OE-oxnuEe_1WjA4WJMNwztrdPmu5Cl9PgzHZ9DWewnh-uwjHi2od0M6qZuXTs5vgjDAaLagKSoCgD3R-MB28Qg'.]
+2026-05-24 14:01:15 [http-nio-8081-exec-8] DEBUG o.s.web.servlet.DispatcherServlet - Completed 404 NOT_FOUND
+2026-05-24 14:01:17 [http-nio-8081-exec-9] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/dish/category/all", parameters={}
+2026-05-24 14:01:17 [http-nio-8081-exec-9] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.DishController#getAllCategories()
+2026-05-24 14:01:17 [http-nio-8081-exec-9] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 14:01:17 [http-nio-8081-exec-9] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=[DishCategory(categoryId=1, categoryName=家常菜, coverUrl=https://cdn.e (truncated)...]
+2026-05-24 14:01:17 [http-nio-8081-exec-9] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 14:27:37 [http-nio-8081-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/dish/category/all", parameters={}
+2026-05-24 14:27:37 [http-nio-8081-exec-2] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.DishController#getAllCategories()
+2026-05-24 14:27:37 [http-nio-8081-exec-2] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 14:27:37 [http-nio-8081-exec-2] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=[DishCategory(categoryId=1, categoryName=家常菜, coverUrl=https://cdn.e (truncated)...]
+2026-05-24 14:27:37 [http-nio-8081-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 14:27:44 [http-nio-8081-exec-4] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/dish/list/byCategory?categoryId=1", parameters={masked}
+2026-05-24 14:27:44 [http-nio-8081-exec-4] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.DishController#getDishesByCategory(Long)
+2026-05-24 14:27:44 [http-nio-8081-exec-4] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 14:27:44 [http-nio-8081-exec-4] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=[Dish(dishId=1, categoryId=1, dishName=红烧肉, dishImg=https://cdn.exam (truncated)...]
+2026-05-24 14:27:44 [http-nio-8081-exec-4] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 14:27:46 [http-nio-8081-exec-10] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/dish/category/all", parameters={}
+2026-05-24 14:27:46 [http-nio-8081-exec-10] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.DishController#getAllCategories()
+2026-05-24 14:27:46 [http-nio-8081-exec-10] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 14:27:46 [http-nio-8081-exec-10] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=[DishCategory(categoryId=1, categoryName=家常菜, coverUrl=https://cdn.e (truncated)...]
+2026-05-24 14:27:46 [http-nio-8081-exec-10] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$PROJECT_DIR$/db/schema.sql" value="6ae8b8da-d687-457f-9e73-e3287ddd0df7" />
+    <file url="file://$PROJECT_DIR$/db/test-data.sql" value="6ae8b8da-d687-457f-9e73-e3287ddd0df7" />
+    <file url="file://$PROJECT_DIR$/src/main/java/cdut/_202419020211/mapper/DishCategoryMapper.java" value="6ae8b8da-d687-457f-9e73-e3287ddd0df7" />
+    <file url="file://$PROJECT_DIR$/src/main/java/cdut/_202419020211/mapper/FamilyMapper.java" value="6ae8b8da-d687-457f-9e73-e3287ddd0df7" />
+  </component>
+</project>
