@@ -47,7 +47,7 @@ app:
     app-secret: your-app-secret
 
 oss:
-  endpoint: oss-cn-chengdu.aliyuncs.com                 # 你的OSS Endpoint
-  accessKeyId: LTAI5t7weD2hreXeZgQZCPzL                 # 你的AccessKey ID
-  accessKeySecret: r2rUK4bDRx7haZ2kTOTcFsJg0MQRjx       # 你的AccessKey Secret
-  bucketName: java-money                                # 你的Bucket名称
+  endpoint: ${OSS_ENDPOINT}
+  accessKeyId: ${OSS_ACCESS_KEY_ID}
+  accessKeySecret: ${OSS_ACCESS_KEY_SECRET}
+  bucketName: ${OSS_BUCKET_NAME}                          # 你的Bucket名称
