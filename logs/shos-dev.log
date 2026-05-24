@@ -3257,3 +3257,161 @@ Caused by: java.sql.SQLSyntaxErrorException: Unknown column 'avatar_url' in 'fie
 2026-05-24 20:52:08 [tomcat-shutdown] INFO  o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
 2026-05-24 20:52:08 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
 2026-05-24 20:52:08 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-05-24 20:52:11 [main] INFO  cdut._202419020211.ShosApplication - Starting ShosApplication using Java 25.0.1 with PID 35664 (E:\SmartHomeOrderingSystem\SHOS\target\classes started by QYMONEY in E:\SmartHomeOrderingSystem\SHOS)
+2026-05-24 20:52:11 [main] DEBUG cdut._202419020211.ShosApplication - Running with Spring Boot v4.0.6, Spring v7.0.7
+2026-05-24 20:52:11 [main] INFO  cdut._202419020211.ShosApplication - The following 1 profile is active: "dev"
+2026-05-24 20:52:12 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-05-24 20:52:12 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-05-24 20:52:12 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 10 ms. Found 0 Redis repository interfaces.
+2026-05-24 20:52:12 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8081 (http)
+2026-05-24 20:52:12 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-05-24 20:52:12 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-24 20:52:12 [main] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 1039 ms
+2026-05-24 20:52:12 [main] DEBUG o.s.w.f.ServerHttpObservationFilter - Filter 'webMvcObservationFilter' configured for use
+2026-05-24 20:52:13 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - 66 mappings in 'requestMappingHandlerMapping'
+2026-05-24 20:52:13 [main] DEBUG o.s.w.s.h.SimpleUrlHandlerMapping - Patterns [/webjars/**, /**, /swagger-ui/**, /swagger-ui/*swagger-initializer.js, /webjars/*swagger-ui/**, /webjars/*swagger-ui/*swagger-initializer.js, /webjars/*swagger-ui/5.32.2/*swagger-initializer.js] in 'resourceHandlerMapping'
+2026-05-24 20:52:13 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerAdapter - ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 2 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-05-24 20:52:13 [main] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - ControllerAdvice beans: 2 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-05-24 20:52:13 [main] INFO  c.b.m.e.s.MybatisPlusApplicationContextAware - Register ApplicationContext instances org.springframework.boot.web.server.servlet.context.AnnotationConfigServletWebServerApplicationContext@72bd06ca
+2026-05-24 20:52:13 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2026-05-24 20:52:13 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
+2026-05-24 20:52:13 [main] INFO  cdut._202419020211.ShosApplication - Started ShosApplication in 2.395 seconds (process running for 2.823)
+2026-05-24 20:52:14 [RMI TCP Connection(4)-10.24.33.144] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-24 20:52:14 [RMI TCP Connection(4)-10.24.33.144] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-05-24 20:52:14 [RMI TCP Connection(4)-10.24.33.144] DEBUG o.s.web.servlet.DispatcherServlet - Detected StandardServletMultipartResolver
+2026-05-24 20:52:14 [RMI TCP Connection(4)-10.24.33.144] DEBUG o.s.web.servlet.DispatcherServlet - Detected AcceptHeaderLocaleResolver
+2026-05-24 20:52:14 [RMI TCP Connection(1)-10.24.33.144] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-05-24 20:52:14 [RMI TCP Connection(4)-10.24.33.144] DEBUG o.s.web.servlet.DispatcherServlet - Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@288c06e5
+2026-05-24 20:52:14 [RMI TCP Connection(4)-10.24.33.144] DEBUG o.s.web.servlet.DispatcherServlet - Detected org.springframework.web.servlet.support.SessionFlashMapManager@6042a5a7
+2026-05-24 20:52:14 [RMI TCP Connection(4)-10.24.33.144] DEBUG o.s.web.servlet.DispatcherServlet - enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2026-05-24 20:52:14 [RMI TCP Connection(4)-10.24.33.144] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 3 ms
+2026-05-24 20:52:14 [RMI TCP Connection(1)-10.24.33.144] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@5689425b
+2026-05-24 20:52:14 [RMI TCP Connection(1)-10.24.33.144] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-05-24 20:52:19 [http-nio-8081-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - POST "/api/family/uploadAvatar", parameters={multipart}
+2026-05-24 20:52:19 [http-nio-8081-exec-1] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.FamilyController#uploadFamilyAvatar(MultipartFile)
+2026-05-24 20:52:20 [http-nio-8081-exec-1] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 20:52:20 [http-nio-8081-exec-1] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data={url=https://java-money.oss-cn-chengdu.aliyuncs.com/2026/05/731389aa (truncated)...]
+2026-05-24 20:52:20 [http-nio-8081-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 20:52:20 [http-nio-8081-exec-7] DEBUG o.s.web.servlet.DispatcherServlet - POST "/api/family/avatar/update", parameters={}
+2026-05-24 20:52:20 [http-nio-8081-exec-7] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.FamilyController#updateFamilyAvatar(Long, Map)
+2026-05-24 20:52:20 [http-nio-8081-exec-7] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Read "application/json;charset=UTF-8" to [{familyId=4, avatarUrl=https://java-money.oss-cn-chengdu.aliyuncs.com/2026/05/731389aa-dd3a-4272-88d (truncated)...]
+2026-05-24 20:52:20 [http-nio-8081-exec-7] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 20:52:20 [http-nio-8081-exec-7] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=家庭头像更新成功, data=null)]
+2026-05-24 20:52:20 [http-nio-8081-exec-7] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 20:52:33 [http-nio-8081-exec-3] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/family/my/list", parameters={}
+2026-05-24 20:52:33 [http-nio-8081-exec-3] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.FamilyController#getMyFamilies(Long)
+2026-05-24 20:52:33 [http-nio-8081-exec-3] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 20:52:33 [http-nio-8081-exec-3] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=[FamilyListOV(familyId=4, familyName=广西煎蛋群, familyCode=462635, intro (truncated)...]
+2026-05-24 20:52:33 [http-nio-8081-exec-3] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 20:52:34 [http-nio-8081-exec-4] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/user/info/get", parameters={}
+2026-05-24 20:52:34 [http-nio-8081-exec-4] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.UserController#getUserInfo(Long)
+2026-05-24 20:52:34 [http-nio-8081-exec-4] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 20:52:34 [http-nio-8081-exec-4] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=User(userId=10, openId=, nickName=MONEY, avatarUrl=, gender=1, birth (truncated)...]
+2026-05-24 20:52:34 [http-nio-8081-exec-4] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 20:52:37 [http-nio-8081-exec-5] DEBUG o.s.web.servlet.DispatcherServlet - POST "/api/user/avatar/upload", parameters={multipart}
+2026-05-24 20:52:37 [http-nio-8081-exec-5] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.UserController#uploadUserAvatar(MultipartFile)
+2026-05-24 20:52:37 [http-nio-8081-exec-5] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 20:52:37 [http-nio-8081-exec-5] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data={url=https://java-money.oss-cn-chengdu.aliyuncs.com/2026/05/5eba7711 (truncated)...]
+2026-05-24 20:52:37 [http-nio-8081-exec-5] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 20:52:37 [http-nio-8081-exec-6] DEBUG o.s.web.servlet.DispatcherServlet - POST "/api/user/avatar/update", parameters={}
+2026-05-24 20:52:37 [http-nio-8081-exec-6] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.UserController#updateUserAvatar(Long, Map)
+2026-05-24 20:52:37 [http-nio-8081-exec-6] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Read "application/json;charset=UTF-8" to [{avatarUrl=https://java-money.oss-cn-chengdu.aliyuncs.com/2026/05/5eba7711-0102-4bca-b082-cec45aa9e7 (truncated)...]
+2026-05-24 20:52:37 [http-nio-8081-exec-6] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 20:52:37 [http-nio-8081-exec-6] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=头像更新成功, data=null)]
+2026-05-24 20:52:37 [http-nio-8081-exec-6] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 20:52:41 [http-nio-8081-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/user/info/get", parameters={}
+2026-05-24 20:52:41 [http-nio-8081-exec-2] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.UserController#getUserInfo(Long)
+2026-05-24 20:52:41 [http-nio-8081-exec-2] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 20:52:41 [http-nio-8081-exec-2] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=User(userId=10, openId=, nickName=MONEY, avatarUrl=https://java-mone (truncated)...]
+2026-05-24 20:52:41 [http-nio-8081-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 20:52:57 [http-nio-8081-exec-8] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/family/my/list", parameters={}
+2026-05-24 20:52:57 [http-nio-8081-exec-8] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.FamilyController#getMyFamilies(Long)
+2026-05-24 20:52:57 [http-nio-8081-exec-8] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 20:52:57 [http-nio-8081-exec-8] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=[FamilyListOV(familyId=4, familyName=广西煎蛋群, familyCode=462635, intro (truncated)...]
+2026-05-24 20:52:57 [http-nio-8081-exec-8] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 20:52:58 [http-nio-8081-exec-9] DEBUG o.s.web.servlet.DispatcherServlet - POST "/api/family/switch", parameters={}
+2026-05-24 20:52:58 [http-nio-8081-exec-9] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.FamilyController#switchFamily(Long, Map)
+2026-05-24 20:52:58 [http-nio-8081-exec-9] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Read "application/json;charset=UTF-8" to [{familyId=4}]
+2026-05-24 20:52:58 [http-nio-8081-exec-9] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 20:52:58 [http-nio-8081-exec-9] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=null)]
+2026-05-24 20:52:58 [http-nio-8081-exec-9] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 20:52:58 [http-nio-8081-exec-10] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/chat/history/list?familyId=4&pageNum=1&pageSize=20", parameters={masked}
+2026-05-24 20:52:58 [http-nio-8081-exec-10] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.ChatController#getHistory(Long, int, int)
+2026-05-24 20:52:58 [http-nio-8081-exec-10] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 20:52:58 [http-nio-8081-exec-10] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=PageResult(total=0, pages=0, list=[]))]
+2026-05-24 20:52:58 [http-nio-8081-exec-10] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 20:52:58 [http-nio-8081-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - GET "/chat/connect/4/eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjEwLCJzdWIiOiIxMCIsImlhdCI6MTc3OTYyNTcxNiwiZXhwIjoxNzc5NzEyMTE2fQ.EmR9zVwCSnc-UTDAHUg52TUQusRCE-TQgC3ME_bm182iwf9zp_au7edpv3hYv6Tlxcqqx5eT8FGMKjtDSoNuIQ", parameters={}
+2026-05-24 20:52:58 [http-nio-8081-exec-1] DEBUG o.s.w.s.h.SimpleUrlHandlerMapping - Mapped to ResourceHttpRequestHandler [classpath [META-INF/resources/], classpath [resources/], classpath [static/], classpath [public/], ServletContext [/]]
+2026-05-24 20:52:58 [http-nio-8081-exec-1] DEBUG o.s.web.cors.DefaultCorsProcessor - Skip: no CORS configuration has been provided
+2026-05-24 20:52:58 [http-nio-8081-exec-1] DEBUG o.s.w.s.r.ResourceHttpRequestHandler - Resource not found for path [chat/connect/4/eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjEwLCJzdWIiOiIxMCIsImlhdCI6MTc3OTYyNTcxNiwiZXhwIjoxNzc5NzEyMTE2fQ.EmR9zVwCSnc-UTDAHUg52TUQusRCE-TQgC3ME_bm182iwf9zp_au7edpv3hYv6Tlxcqqx5eT8FGMKjtDSoNuIQ]
+2026-05-24 20:52:58 [http-nio-8081-exec-1] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Using @ExceptionHandler cdut._202419020211.common.exception.GlobalExceptionHandler#handleNoResourceFound(NoResourceFoundException)
+2026-05-24 20:52:58 [http-nio-8081-exec-1] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 20:52:58 [http-nio-8081-exec-1] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=404, msg=请求的资源不存在, data=null)]
+2026-05-24 20:52:58 [http-nio-8081-exec-1] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource chat/connect/4/eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjEwLCJzdWIiOiIxMCIsImlhdCI6MTc3OTYyNTcxNiwiZXhwIjoxNzc5NzEyMTE2fQ.EmR9zVwCSnc-UTDAHUg52TUQusRCE-TQgC3ME_bm182iwf9zp_au7edpv3hYv6Tlxcqqx5eT8FGMKjtDSoNuIQ for request '/chat/connect/4/eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjEwLCJzdWIiOiIxMCIsImlhdCI6MTc3OTYyNTcxNiwiZXhwIjoxNzc5NzEyMTE2fQ.EmR9zVwCSnc-UTDAHUg52TUQusRCE-TQgC3ME_bm182iwf9zp_au7edpv3hYv6Tlxcqqx5eT8FGMKjtDSoNuIQ'.]
+2026-05-24 20:52:58 [http-nio-8081-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Completed 404 NOT_FOUND
+2026-05-24 20:53:01 [http-nio-8081-exec-7] DEBUG o.s.web.servlet.DispatcherServlet - GET "/chat/connect/4/eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjEwLCJzdWIiOiIxMCIsImlhdCI6MTc3OTYyNTcxNiwiZXhwIjoxNzc5NzEyMTE2fQ.EmR9zVwCSnc-UTDAHUg52TUQusRCE-TQgC3ME_bm182iwf9zp_au7edpv3hYv6Tlxcqqx5eT8FGMKjtDSoNuIQ", parameters={}
+2026-05-24 20:53:01 [http-nio-8081-exec-7] DEBUG o.s.w.s.h.SimpleUrlHandlerMapping - Mapped to ResourceHttpRequestHandler [classpath [META-INF/resources/], classpath [resources/], classpath [static/], classpath [public/], ServletContext [/]]
+2026-05-24 20:53:01 [http-nio-8081-exec-7] DEBUG o.s.web.cors.DefaultCorsProcessor - Skip: no CORS configuration has been provided
+2026-05-24 20:53:01 [http-nio-8081-exec-7] DEBUG o.s.w.s.r.ResourceHttpRequestHandler - Resource not found for path [chat/connect/4/eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjEwLCJzdWIiOiIxMCIsImlhdCI6MTc3OTYyNTcxNiwiZXhwIjoxNzc5NzEyMTE2fQ.EmR9zVwCSnc-UTDAHUg52TUQusRCE-TQgC3ME_bm182iwf9zp_au7edpv3hYv6Tlxcqqx5eT8FGMKjtDSoNuIQ]
+2026-05-24 20:53:01 [http-nio-8081-exec-7] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Using @ExceptionHandler cdut._202419020211.common.exception.GlobalExceptionHandler#handleNoResourceFound(NoResourceFoundException)
+2026-05-24 20:53:01 [http-nio-8081-exec-7] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 20:53:01 [http-nio-8081-exec-7] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=404, msg=请求的资源不存在, data=null)]
+2026-05-24 20:53:01 [http-nio-8081-exec-7] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource chat/connect/4/eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjEwLCJzdWIiOiIxMCIsImlhdCI6MTc3OTYyNTcxNiwiZXhwIjoxNzc5NzEyMTE2fQ.EmR9zVwCSnc-UTDAHUg52TUQusRCE-TQgC3ME_bm182iwf9zp_au7edpv3hYv6Tlxcqqx5eT8FGMKjtDSoNuIQ for request '/chat/connect/4/eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjEwLCJzdWIiOiIxMCIsImlhdCI6MTc3OTYyNTcxNiwiZXhwIjoxNzc5NzEyMTE2fQ.EmR9zVwCSnc-UTDAHUg52TUQusRCE-TQgC3ME_bm182iwf9zp_au7edpv3hYv6Tlxcqqx5eT8FGMKjtDSoNuIQ'.]
+2026-05-24 20:53:01 [http-nio-8081-exec-7] DEBUG o.s.web.servlet.DispatcherServlet - Completed 404 NOT_FOUND
+2026-05-24 20:53:05 [http-nio-8081-exec-3] DEBUG o.s.web.servlet.DispatcherServlet - GET "/chat/connect/4/eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjEwLCJzdWIiOiIxMCIsImlhdCI6MTc3OTYyNTcxNiwiZXhwIjoxNzc5NzEyMTE2fQ.EmR9zVwCSnc-UTDAHUg52TUQusRCE-TQgC3ME_bm182iwf9zp_au7edpv3hYv6Tlxcqqx5eT8FGMKjtDSoNuIQ", parameters={}
+2026-05-24 20:53:05 [http-nio-8081-exec-3] DEBUG o.s.w.s.h.SimpleUrlHandlerMapping - Mapped to ResourceHttpRequestHandler [classpath [META-INF/resources/], classpath [resources/], classpath [static/], classpath [public/], ServletContext [/]]
+2026-05-24 20:53:05 [http-nio-8081-exec-3] DEBUG o.s.web.cors.DefaultCorsProcessor - Skip: no CORS configuration has been provided
+2026-05-24 20:53:05 [http-nio-8081-exec-3] DEBUG o.s.w.s.r.ResourceHttpRequestHandler - Resource not found for path [chat/connect/4/eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjEwLCJzdWIiOiIxMCIsImlhdCI6MTc3OTYyNTcxNiwiZXhwIjoxNzc5NzEyMTE2fQ.EmR9zVwCSnc-UTDAHUg52TUQusRCE-TQgC3ME_bm182iwf9zp_au7edpv3hYv6Tlxcqqx5eT8FGMKjtDSoNuIQ]
+2026-05-24 20:53:05 [http-nio-8081-exec-3] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Using @ExceptionHandler cdut._202419020211.common.exception.GlobalExceptionHandler#handleNoResourceFound(NoResourceFoundException)
+2026-05-24 20:53:05 [http-nio-8081-exec-3] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 20:53:05 [http-nio-8081-exec-3] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=404, msg=请求的资源不存在, data=null)]
+2026-05-24 20:53:05 [http-nio-8081-exec-3] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource chat/connect/4/eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjEwLCJzdWIiOiIxMCIsImlhdCI6MTc3OTYyNTcxNiwiZXhwIjoxNzc5NzEyMTE2fQ.EmR9zVwCSnc-UTDAHUg52TUQusRCE-TQgC3ME_bm182iwf9zp_au7edpv3hYv6Tlxcqqx5eT8FGMKjtDSoNuIQ for request '/chat/connect/4/eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjEwLCJzdWIiOiIxMCIsImlhdCI6MTc3OTYyNTcxNiwiZXhwIjoxNzc5NzEyMTE2fQ.EmR9zVwCSnc-UTDAHUg52TUQusRCE-TQgC3ME_bm182iwf9zp_au7edpv3hYv6Tlxcqqx5eT8FGMKjtDSoNuIQ'.]
+2026-05-24 20:53:05 [http-nio-8081-exec-3] DEBUG o.s.web.servlet.DispatcherServlet - Completed 404 NOT_FOUND
+2026-05-24 20:53:08 [http-nio-8081-exec-4] DEBUG o.s.web.servlet.DispatcherServlet - GET "/chat/connect/4/eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjEwLCJzdWIiOiIxMCIsImlhdCI6MTc3OTYyNTcxNiwiZXhwIjoxNzc5NzEyMTE2fQ.EmR9zVwCSnc-UTDAHUg52TUQusRCE-TQgC3ME_bm182iwf9zp_au7edpv3hYv6Tlxcqqx5eT8FGMKjtDSoNuIQ", parameters={}
+2026-05-24 20:53:08 [http-nio-8081-exec-4] DEBUG o.s.w.s.h.SimpleUrlHandlerMapping - Mapped to ResourceHttpRequestHandler [classpath [META-INF/resources/], classpath [resources/], classpath [static/], classpath [public/], ServletContext [/]]
+2026-05-24 20:53:08 [http-nio-8081-exec-4] DEBUG o.s.web.cors.DefaultCorsProcessor - Skip: no CORS configuration has been provided
+2026-05-24 20:53:08 [http-nio-8081-exec-4] DEBUG o.s.w.s.r.ResourceHttpRequestHandler - Resource not found for path [chat/connect/4/eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjEwLCJzdWIiOiIxMCIsImlhdCI6MTc3OTYyNTcxNiwiZXhwIjoxNzc5NzEyMTE2fQ.EmR9zVwCSnc-UTDAHUg52TUQusRCE-TQgC3ME_bm182iwf9zp_au7edpv3hYv6Tlxcqqx5eT8FGMKjtDSoNuIQ]
+2026-05-24 20:53:08 [http-nio-8081-exec-4] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Using @ExceptionHandler cdut._202419020211.common.exception.GlobalExceptionHandler#handleNoResourceFound(NoResourceFoundException)
+2026-05-24 20:53:08 [http-nio-8081-exec-4] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 20:53:08 [http-nio-8081-exec-4] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=404, msg=请求的资源不存在, data=null)]
+2026-05-24 20:53:08 [http-nio-8081-exec-4] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource chat/connect/4/eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjEwLCJzdWIiOiIxMCIsImlhdCI6MTc3OTYyNTcxNiwiZXhwIjoxNzc5NzEyMTE2fQ.EmR9zVwCSnc-UTDAHUg52TUQusRCE-TQgC3ME_bm182iwf9zp_au7edpv3hYv6Tlxcqqx5eT8FGMKjtDSoNuIQ for request '/chat/connect/4/eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjEwLCJzdWIiOiIxMCIsImlhdCI6MTc3OTYyNTcxNiwiZXhwIjoxNzc5NzEyMTE2fQ.EmR9zVwCSnc-UTDAHUg52TUQusRCE-TQgC3ME_bm182iwf9zp_au7edpv3hYv6Tlxcqqx5eT8FGMKjtDSoNuIQ'.]
+2026-05-24 20:53:08 [http-nio-8081-exec-4] DEBUG o.s.web.servlet.DispatcherServlet - Completed 404 NOT_FOUND
+2026-05-24 20:53:08 [http-nio-8081-exec-5] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/family/my/list", parameters={}
+2026-05-24 20:53:08 [http-nio-8081-exec-5] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.FamilyController#getMyFamilies(Long)
+2026-05-24 20:53:08 [http-nio-8081-exec-5] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 20:53:08 [http-nio-8081-exec-5] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=[FamilyListOV(familyId=4, familyName=广西煎蛋群, familyCode=462635, intro (truncated)...]
+2026-05-24 20:53:08 [http-nio-8081-exec-5] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 20:53:09 [http-nio-8081-exec-6] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/dish/category/all", parameters={}
+2026-05-24 20:53:09 [http-nio-8081-exec-6] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.DishController#getAllCategories()
+2026-05-24 20:53:09 [http-nio-8081-exec-6] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 20:53:09 [http-nio-8081-exec-6] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=[DishCategory(categoryId=1, categoryName=家常菜, coverUrl=https://cdn.e (truncated)...]
+2026-05-24 20:53:09 [http-nio-8081-exec-6] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 20:53:10 [http-nio-8081-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/dish/category/all", parameters={}
+2026-05-24 20:53:10 [http-nio-8081-exec-8] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/dish/family/list?familyId=4", parameters={masked}
+2026-05-24 20:53:10 [http-nio-8081-exec-8] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.DishController#getFamilyDishes(Long, Long)
+2026-05-24 20:53:10 [http-nio-8081-exec-2] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.DishController#getAllCategories()
+2026-05-24 20:53:10 [http-nio-8081-exec-8] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 20:53:10 [http-nio-8081-exec-8] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=[])]
+2026-05-24 20:53:10 [http-nio-8081-exec-2] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 20:53:10 [http-nio-8081-exec-2] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=[DishCategory(categoryId=1, categoryName=家常菜, coverUrl=https://cdn.e (truncated)...]
+2026-05-24 20:53:10 [http-nio-8081-exec-8] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 20:53:10 [http-nio-8081-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 20:53:12 [http-nio-8081-exec-9] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/chat/history/list?familyId=4&pageNum=1&pageSize=20", parameters={masked}
+2026-05-24 20:53:12 [http-nio-8081-exec-9] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.ChatController#getHistory(Long, int, int)
+2026-05-24 20:53:12 [http-nio-8081-exec-9] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 20:53:12 [http-nio-8081-exec-9] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=PageResult(total=0, pages=0, list=[]))]
+2026-05-24 20:53:12 [http-nio-8081-exec-9] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-05-24 20:53:12 [http-nio-8081-exec-10] DEBUG o.s.web.servlet.DispatcherServlet - GET "/chat/connect/4/eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjEwLCJzdWIiOiIxMCIsImlhdCI6MTc3OTYyNTcxNiwiZXhwIjoxNzc5NzEyMTE2fQ.EmR9zVwCSnc-UTDAHUg52TUQusRCE-TQgC3ME_bm182iwf9zp_au7edpv3hYv6Tlxcqqx5eT8FGMKjtDSoNuIQ", parameters={}
+2026-05-24 20:53:12 [http-nio-8081-exec-10] DEBUG o.s.w.s.h.SimpleUrlHandlerMapping - Mapped to ResourceHttpRequestHandler [classpath [META-INF/resources/], classpath [resources/], classpath [static/], classpath [public/], ServletContext [/]]
+2026-05-24 20:53:12 [http-nio-8081-exec-10] DEBUG o.s.web.cors.DefaultCorsProcessor - Skip: no CORS configuration has been provided
+2026-05-24 20:53:12 [http-nio-8081-exec-10] DEBUG o.s.w.s.r.ResourceHttpRequestHandler - Resource not found for path [chat/connect/4/eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjEwLCJzdWIiOiIxMCIsImlhdCI6MTc3OTYyNTcxNiwiZXhwIjoxNzc5NzEyMTE2fQ.EmR9zVwCSnc-UTDAHUg52TUQusRCE-TQgC3ME_bm182iwf9zp_au7edpv3hYv6Tlxcqqx5eT8FGMKjtDSoNuIQ]
+2026-05-24 20:53:12 [http-nio-8081-exec-10] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Using @ExceptionHandler cdut._202419020211.common.exception.GlobalExceptionHandler#handleNoResourceFound(NoResourceFoundException)
+2026-05-24 20:53:12 [http-nio-8081-exec-10] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 20:53:12 [http-nio-8081-exec-10] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=404, msg=请求的资源不存在, data=null)]
+2026-05-24 20:53:12 [http-nio-8081-exec-10] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource chat/connect/4/eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjEwLCJzdWIiOiIxMCIsImlhdCI6MTc3OTYyNTcxNiwiZXhwIjoxNzc5NzEyMTE2fQ.EmR9zVwCSnc-UTDAHUg52TUQusRCE-TQgC3ME_bm182iwf9zp_au7edpv3hYv6Tlxcqqx5eT8FGMKjtDSoNuIQ for request '/chat/connect/4/eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjEwLCJzdWIiOiIxMCIsImlhdCI6MTc3OTYyNTcxNiwiZXhwIjoxNzc5NzEyMTE2fQ.EmR9zVwCSnc-UTDAHUg52TUQusRCE-TQgC3ME_bm182iwf9zp_au7edpv3hYv6Tlxcqqx5eT8FGMKjtDSoNuIQ'.]
+2026-05-24 20:53:12 [http-nio-8081-exec-10] DEBUG o.s.web.servlet.DispatcherServlet - Completed 404 NOT_FOUND
+2026-05-24 20:53:14 [http-nio-8081-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/dish/category/all", parameters={}
+2026-05-24 20:53:14 [http-nio-8081-exec-1] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to cdut._202419020211.controller.DishController#getAllCategories()
+2026-05-24 20:53:14 [http-nio-8081-exec-1] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2026-05-24 20:53:14 [http-nio-8081-exec-1] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [Result(code=200, msg=操作成功, data=[DishCategory(categoryId=1, categoryName=家常菜, coverUrl=https://cdn.e (truncated)...]
+2026-05-24 20:53:14 [http-nio-8081-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
