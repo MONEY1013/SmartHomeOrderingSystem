@@ -127,7 +127,7 @@ public class FamilyServiceImpl extends ServiceImpl<FamilyMapper, Family> impleme
 
     @Override
     public Result<Object> kickMember(Long currentUserId, Long familyId, Long userId) {
-        // TODO: 实现踢出家庭成员逻辑
+        // 实现踢出家庭成员逻辑
         // 1. 验证操作者是否是管理员
         FamilyMember familyMember = familyMemberMapper.selectByFamilyIdAndUserId(familyId, currentUserId);
         if (familyMember == null || !familyMember.getRole().equals("管理员")) {
@@ -164,7 +164,7 @@ public class FamilyServiceImpl extends ServiceImpl<FamilyMapper, Family> impleme
 
     @Override
     public String uploadFamilyAvatar(MultipartFile file) throws Exception {
-        // TODO: 实现家庭头像上传至阿里云OSS业务逻辑
+        // 实现家庭头像上传至阿里云OSS业务逻辑
         String originalFilename = file.getOriginalFilename();
         if (originalFilename == null || originalFilename.isEmpty()) {
             throw new BusinessException(400, "文件名不能为空");
@@ -181,7 +181,7 @@ public class FamilyServiceImpl extends ServiceImpl<FamilyMapper, Family> impleme
         }
         // 验证当前用户是否是该家庭的管理员
         FamilyMember member = familyMemberMapper.selectByFamilyIdAndUserId(familyId, currentUserId);
-        if (member == null || !"admin".equals(member.getRole())) {
+        if (member == null || !"管理员".equals(member.getRole())) {
             throw new BusinessException(403, "仅家庭管理员可以修改家庭头像");
         }
         family.setAvatarUrl(avatarUrl);

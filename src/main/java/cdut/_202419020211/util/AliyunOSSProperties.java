@@ -10,7 +10,7 @@ import org.springframework.stereotype.Component;
 @ConfigurationProperties(prefix = "aliyun.oss")
 public class AliyunOSSProperties {
 
-    private String endpoint;
-    private String bucketName;
-    private String region;
+    private String endpoint = "oss-cn-chengdu.aliyuncs.com";
+    private String bucketName = "java-money";
+    private String region = "cn-chengdu";
 }

@@ -70,12 +70,11 @@ public class FamilyController {
 
     @Operation(summary = "踢出家庭成员")
     @PostMapping("/member/kick")
-    public Result<Void> kickMember(@RequestAttribute(value = "currentUserId", required = false) Long currentUserId,
+    public Result<Object> kickMember(@RequestAttribute(value = "currentUserId", required = false) Long currentUserId,
                                     @RequestBody Map<String, Object> params) {
         Long familyId = ((Number) params.get("familyId")).longValue();
         Long userId = ((Number) params.get("userId")).longValue();
-        familyService.kickMember(currentUserId, familyId, userId);
-        return Result.success();
+        return familyService.kickMember(currentUserId, familyId, userId);
     }
 
     @Operation(summary = "退出家庭")
@@ -87,7 +86,7 @@ public class FamilyController {
         return Result.success();
     }
 
-    // TODO: 切换当前家庭（前端家庭列表页需要此接口）
+    // 切换当前家庭（前端家庭列表页需要此接口）
     @Operation(summary = "切换当前家庭")
     @PostMapping("/switch")
     public Result<Void> switchFamily(@RequestAttribute(value = "currentUserId", required = false) Long currentUserId,
@@ -100,7 +99,7 @@ public class FamilyController {
     @Operation(summary = "上传家庭头像")
     @PostMapping("/uploadAvatar")
     public Result<Map<String, String>> uploadFamilyAvatar(@RequestParam("file") MultipartFile file) {
-        // TODO: 实现家庭头像上传接口逻辑
+        // 实现家庭头像上传接口逻辑
         try {
             String url = familyService.uploadFamilyAvatar(file);
             return Result.success(Map.of("url", url));
@@ -113,7 +112,7 @@ public class FamilyController {
     @PostMapping("/avatar/update")
     public Result<Void> updateFamilyAvatar(@RequestAttribute(value = "currentUserId", required = false) Long currentUserId,
                                             @RequestBody Map<String, Object> params) {
-        // TODO: 实现更新家庭头像接口逻辑
+        // 实现更新家庭头像接口逻辑
         Long familyId = ((Number) params.get("familyId")).longValue();
         String avatarUrl = (String) params.get("avatarUrl");
         familyService.updateFamilyAvatar(currentUserId, familyId, avatarUrl);
